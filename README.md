@@ -1,4 +1,4 @@
-## Bem-vindo(a) ao perfil do Robson 😁
+## Bem-vindo(a) ao perfil do Robson!
 
  <div>
    <a href="https://github.com/robsoncdesouza">
